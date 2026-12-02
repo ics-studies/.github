@@ -56,9 +56,9 @@ narrative-games imprint of ICS.
 - [The Adjudicator](https://github.com/ics-studies/the-adjudicator) — free
   four-case sci-fi courtroom demo.
 - [Rollback: The Tribunal of Stars](https://github.com/ics-studies/rollback-the-tribunal-of-stars)
-  — in development.
+  — free complete-prologue demo; later chapters in development.
 - [First Contact: Unknown Mind](https://github.com/ics-studies/first-contact-unknown-mind)
-  — in development.
+  — free Aster vertical slice; additional minds in development.
 - [Before the Rollback](https://github.com/ics-studies/before-the-rollback) —
   English vertical slice.
 
