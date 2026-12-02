@@ -40,9 +40,33 @@ long-horizon decisions and ICS products.
 - [FCP-Stack](https://github.com/ics-studies/fcp-stack) — open protocol and
   exercise infrastructure for a possible first-contact event.
 
+## Publications
+
+- [ICS Publications](https://github.com/ics-studies/ics-publications) — online
+  reading, versioned mirrors, errata and scholarly discussion for ICS books and
+  white papers. Full downloads are not provided by the reader.
+- [ICS academic publication hub](https://ics-studies.org/en/publications.html) —
+  canonical reading and publication information.
+
+## Games
+
+[Stewardship Studio](https://github.com/ics-studies/stewardship-studio) is the
+narrative-games imprint of ICS.
+
+- [The Adjudicator](https://github.com/ics-studies/the-adjudicator) — free
+  four-case sci-fi courtroom demo.
+- [Rollback: The Tribunal of Stars](https://github.com/ics-studies/rollback-the-tribunal-of-stars)
+  — in development.
+- [First Contact: Unknown Mind](https://github.com/ics-studies/first-contact-unknown-mind)
+  — in development.
+- [Before the Rollback](https://github.com/ics-studies/before-the-rollback) —
+  English vertical slice.
+
 ## Portfolio and research
 
 - [ICS Product Portfolio](https://github.com/ics-studies/ics-portfolio)
+- [ics-studies.org public site mirror](https://github.com/ics-studies/ics-studies.org)
+  — deployable public web output; internal manuscripts and credentials excluded.
 - [ICS academic website](https://ics-studies.org/en/)
 - [ICS publications on Zenodo](https://zenodo.org/)
 
