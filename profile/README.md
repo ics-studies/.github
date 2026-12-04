@@ -33,6 +33,31 @@ and explicit structural gaps.
 An open evidence, uncertainty, constraint and version-governance kernel for
 long-horizon decisions and ICS products.
 
+## Institutional governance products
+
+### [IGT-Sovereign](https://github.com/ics-studies/igt-sovereign)
+
+Intergenerational governance evidence workbench for sovereign funds, public
+pensions and other long-lived capital. It makes beneficiary assumptions,
+uncertainty, capital effects, revision authority, rollback and precedent
+reviewable.
+
+### [SynBio-Guardian](https://github.com/ics-studies/synbio-guardian)
+
+Defensive, controlled-access biosafety governance workbench. It connects
+policy, screening attestations, containment evidence, named authority and
+external-review triggers without storing hazardous biological payloads.
+
+### [Memetic Firewall](https://github.com/ics-studies/memetic-firewall)
+
+Neutral information-integrity evidence workbench. It preserves provenance,
+authorized amplification observations, competing interpretations, corrections,
+appeals and institutional action authority in one reviewable record.
+
+All three are `0.1.0` public reference releases and use one founding
+institutional pilot: US$3,500 one-time for a 45-day standard pilot, with
+MIT-Arbiter included and no subscription, usage charge or automatic renewal.
+
 ## Long-horizon systems
 
 - [DS-EOS](https://github.com/ics-studies/ds-eos) — deep-space governance,
