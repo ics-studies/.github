@@ -35,13 +35,6 @@ long-horizon decisions and ICS products.
 
 ## Institutional governance products
 
-### [IGT-Sovereign](https://github.com/ics-studies/igt-sovereign)
-
-Intergenerational governance evidence workbench for sovereign funds, public
-pensions and other long-lived capital. It makes beneficiary assumptions,
-uncertainty, capital effects, revision authority, rollback and precedent
-reviewable.
-
 ### [SynBio-Guardian](https://github.com/ics-studies/synbio-guardian)
 
 Defensive, controlled-access biosafety governance workbench. It connects
@@ -53,6 +46,13 @@ external-review triggers without storing hazardous biological payloads.
 Neutral information-integrity evidence workbench. It preserves provenance,
 authorized amplification observations, competing interpretations, corrections,
 appeals and institutional action authority in one reviewable record.
+
+### [IGT-Sovereign](https://github.com/ics-studies/igt-sovereign)
+
+Intergenerational governance evidence workbench for sovereign funds, public
+pensions and other long-lived capital. It makes beneficiary assumptions,
+uncertainty, capital effects, revision authority, rollback and precedent
+reviewable.
 
 All three are `0.1.0` public reference releases and use one founding
 institutional pilot: US$3,500 one-time for a 45-day standard pilot, with
