@@ -14,40 +14,34 @@ expansion and possible cross-civilizational contact, while offering a normative
 framework for AI governance, space governance, existential-risk management and
 intergenerational justice.
 
-## Commercial audit products
+## Products by current-market priority
 
-### [AI Alignment Revisability Audit](https://github.com/ics-studies/ai-alignment-revisability-audit)
+This order reflects current market urgency and purchase readiness, not the
+internal product sequence.
+
+### 1. [AI Alignment Revisability Audit](https://github.com/ics-studies/ai-alignment-revisability-audit)
 
 Evidence-linked review of revision authority, rollback, oversight and operating
 evidence in AI policies, constitutions and governance frameworks.
 
-### [ESG Commitment Audit](https://github.com/ics-studies/esg-commitment-audit)
+### 2. [ESG Commitment Audit](https://github.com/ics-studies/esg-commitment-audit)
 
 Source-linked review of ESG and climate commitments, with page-level evidence
 and explicit structural gaps.
 
-## Shared technical foundation
-
-### [CRE-OS](https://github.com/ics-studies/cre-os)
-
-An open evidence, uncertainty, constraint and version-governance kernel for
-long-horizon decisions and ICS products.
-
-## Institutional governance products
-
-### [SynBio-Guardian](https://github.com/ics-studies/synbio-guardian)
+### 3. [SynBio-Guardian](https://github.com/ics-studies/synbio-guardian)
 
 Defensive, controlled-access biosafety governance workbench. It connects
 policy, screening attestations, containment evidence, named authority and
 external-review triggers without storing hazardous biological payloads.
 
-### [Memetic Firewall](https://github.com/ics-studies/memetic-firewall)
+### 4. [Memetic Firewall](https://github.com/ics-studies/memetic-firewall)
 
 Neutral information-integrity evidence workbench. It preserves provenance,
 authorized amplification observations, competing interpretations, corrections,
 appeals and institutional action authority in one reviewable record.
 
-### [IGT-Sovereign](https://github.com/ics-studies/igt-sovereign)
+### 5. [IGT-Sovereign](https://github.com/ics-studies/igt-sovereign)
 
 Intergenerational governance evidence workbench for sovereign funds, public
 pensions and other long-lived capital. It makes beneficiary assumptions,
@@ -58,12 +52,18 @@ All three are `0.1.0` public reference releases and use one founding
 institutional pilot: US$3,500 one-time for a 45-day standard pilot, with
 MIT-Arbiter included and no subscription, usage charge or automatic renewal.
 
-## Long-horizon systems
+### 6. [CRE-OS](https://github.com/ics-studies/cre-os)
 
-- [DS-EOS](https://github.com/ics-studies/ds-eos) — deep-space governance,
-  planetary protection and reversibility review.
-- [FCP-Stack](https://github.com/ics-studies/fcp-stack) — open protocol and
-  exercise infrastructure for a possible first-contact event.
+An open evidence, uncertainty, constraint and version-governance kernel for
+long-horizon decisions and ICS products.
+
+### 7. [DS-EOS](https://github.com/ics-studies/ds-eos)
+
+Deep-space governance, planetary protection and reversibility review.
+
+### 8. [FCP-Stack](https://github.com/ics-studies/fcp-stack)
+
+Open protocol and exercise infrastructure for a possible first-contact event.
 
 ## Publications
 
